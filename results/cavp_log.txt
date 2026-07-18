@@ -1,0 +1,554 @@
+=================================================================
+C-AVP 完整模型训练
+=================================================================
+
+=================================================================
+C-AVP 模型  特征=ESM2  epochs=50
+=================================================================
+使用设备: cuda
+
+  [Fold 0]  训练=656  验证=164  特征维度=1280
+    Epoch 01: MCC=0.9217  AUPRC=0.9921  AUROC=0.9972  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 02: MCC=0.9365  AUPRC=0.9949  AUROC=0.9982  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 03: MCC=0.9517  AUPRC=0.9973  AUROC=0.9990  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 04: MCC=0.8934  AUPRC=0.9839  AUROC=0.9950  F1=0.9195  Accuracy=0.9573  Precision=0.8696  Recall=0.9756
+    Epoch 05: MCC=0.9509  AUPRC=0.9923  AUROC=0.9972  F1=0.9630  Accuracy=0.9817  Precision=0.9750  Recall=0.9512
+    Epoch 06: MCC=0.9350  AUPRC=0.9967  AUROC=0.9988  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 07: MCC=0.9045  AUPRC=0.9951  AUROC=0.9982  F1=0.9286  Accuracy=0.9634  Precision=0.9070  Recall=0.9512
+    Epoch 08: MCC=0.9217  AUPRC=0.9913  AUROC=0.9966  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 09: MCC=0.9517  AUPRC=0.9966  AUROC=0.9988  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 10: MCC=0.9517  AUPRC=0.9966  AUROC=0.9988  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 11: MCC=0.9217  AUPRC=0.9950  AUROC=0.9982  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 12: MCC=0.9517  AUPRC=0.9971  AUROC=0.9990  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 13: MCC=0.9517  AUPRC=0.9965  AUROC=0.9988  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 14: MCC=0.9517  AUPRC=0.9960  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 15: MCC=0.9517  AUPRC=0.9960  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 16: MCC=0.9517  AUPRC=0.9950  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 17: MCC=0.9365  AUPRC=0.9937  AUROC=0.9978  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 18: MCC=0.9217  AUPRC=0.9937  AUROC=0.9978  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 19: MCC=0.9217  AUPRC=0.9942  AUROC=0.9980  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 20: MCC=0.9182  AUPRC=0.9943  AUROC=0.9980  F1=0.9383  Accuracy=0.9695  Precision=0.9500  Recall=0.9268
+    Epoch 21: MCC=0.9350  AUPRC=0.9945  AUROC=0.9980  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 22: MCC=0.9217  AUPRC=0.9945  AUROC=0.9980  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 23: MCC=0.9217  AUPRC=0.9950  AUROC=0.9982  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 24: MCC=0.9217  AUPRC=0.9955  AUROC=0.9984  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 25: MCC=0.9509  AUPRC=0.9970  AUROC=0.9990  F1=0.9630  Accuracy=0.9817  Precision=0.9750  Recall=0.9512
+    Epoch 26: MCC=0.9365  AUPRC=0.9971  AUROC=0.9990  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 27: MCC=0.9365  AUPRC=0.9947  AUROC=0.9980  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 28: MCC=0.9365  AUPRC=0.9929  AUROC=0.9974  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 29: MCC=0.9365  AUPRC=0.9933  AUROC=0.9976  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 30: MCC=0.9365  AUPRC=0.9937  AUROC=0.9978  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 31: MCC=0.9517  AUPRC=0.9932  AUROC=0.9976  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 32: MCC=0.9517  AUPRC=0.9949  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 33: MCC=0.9217  AUPRC=0.9955  AUROC=0.9984  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 34: MCC=0.9365  AUPRC=0.9955  AUROC=0.9984  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 35: MCC=0.9365  AUPRC=0.9955  AUROC=0.9984  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 36: MCC=0.9365  AUPRC=0.9945  AUROC=0.9980  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 37: MCC=0.9365  AUPRC=0.9941  AUROC=0.9978  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 38: MCC=0.9517  AUPRC=0.9945  AUROC=0.9980  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 39: MCC=0.9365  AUPRC=0.9950  AUROC=0.9982  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 40: MCC=0.9517  AUPRC=0.9954  AUROC=0.9984  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 41: MCC=0.9517  AUPRC=0.9948  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 42: MCC=0.9517  AUPRC=0.9948  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 43: MCC=0.9517  AUPRC=0.9948  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 44: MCC=0.9517  AUPRC=0.9948  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 45: MCC=0.9517  AUPRC=0.9954  AUROC=0.9984  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 46: MCC=0.9517  AUPRC=0.9948  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 47: MCC=0.9517  AUPRC=0.9948  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 48: MCC=0.9517  AUPRC=0.9943  AUROC=0.9980  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 49: MCC=0.9517  AUPRC=0.9948  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 50: MCC=0.9517  AUPRC=0.9948  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+  → Fold 0 最佳Epoch: 3（MCC=0.9517）
+
+  [Fold 1]  训练=656  验证=164  特征维度=1280
+    Epoch 01: MCC=0.8899  AUPRC=0.9946  AUROC=0.9980  F1=0.9176  Accuracy=0.9573  Precision=0.8864  Recall=0.9512
+    Epoch 02: MCC=0.9365  AUPRC=0.9941  AUROC=0.9978  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 03: MCC=0.9512  AUPRC=0.9971  AUROC=0.9990  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 04: MCC=0.9675  AUPRC=0.9988  AUROC=0.9996  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 05: MCC=0.9517  AUPRC=0.9977  AUROC=0.9992  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 06: MCC=0.9517  AUPRC=0.9983  AUROC=0.9994  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 07: MCC=0.9675  AUPRC=0.9989  AUROC=0.9996  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 08: MCC=0.9517  AUPRC=0.9989  AUROC=0.9996  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 09: MCC=0.9675  AUPRC=0.9994  AUROC=0.9998  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 10: MCC=0.9685  AUPRC=0.9989  AUROC=0.9996  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 11: MCC=0.9509  AUPRC=0.9988  AUROC=0.9996  F1=0.9630  Accuracy=0.9817  Precision=0.9750  Recall=0.9512
+    Epoch 12: MCC=0.9675  AUPRC=0.9988  AUROC=0.9996  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 13: MCC=0.9509  AUPRC=0.9988  AUROC=0.9996  F1=0.9630  Accuracy=0.9817  Precision=0.9750  Recall=0.9512
+    Epoch 14: MCC=0.9512  AUPRC=0.9983  AUROC=0.9994  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 15: MCC=0.9675  AUPRC=0.9988  AUROC=0.9996  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 16: MCC=0.9675  AUPRC=0.9988  AUROC=0.9996  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 17: MCC=0.9509  AUPRC=0.9977  AUROC=0.9992  F1=0.9630  Accuracy=0.9817  Precision=0.9750  Recall=0.9512
+    Epoch 18: MCC=0.9517  AUPRC=0.9972  AUROC=0.9990  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 19: MCC=0.9517  AUPRC=0.9972  AUROC=0.9990  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 20: MCC=0.9512  AUPRC=1.0000  AUROC=1.0000  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 21: MCC=0.9512  AUPRC=0.9994  AUROC=0.9998  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 22: MCC=0.9512  AUPRC=0.9988  AUROC=0.9996  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 23: MCC=0.9512  AUPRC=0.9977  AUROC=0.9992  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 24: MCC=0.9509  AUPRC=0.9988  AUROC=0.9996  F1=0.9630  Accuracy=0.9817  Precision=0.9750  Recall=0.9512
+    Epoch 25: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 26: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 27: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 28: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 29: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 30: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 31: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 32: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 33: MCC=0.9512  AUPRC=1.0000  AUROC=1.0000  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 34: MCC=0.9675  AUPRC=0.9994  AUROC=0.9998  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 35: MCC=0.9675  AUPRC=0.9994  AUROC=0.9998  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 36: MCC=0.9675  AUPRC=0.9994  AUROC=0.9998  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 37: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 38: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 39: MCC=0.9837  AUPRC=0.9994  AUROC=0.9998  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 40: MCC=0.9837  AUPRC=0.9994  AUROC=0.9998  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 41: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 42: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 43: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 44: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 45: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 46: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 47: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 48: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 49: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 50: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+  → Fold 1 最佳Epoch: 27（MCC=1.0000）
+
+  [Fold 2]  训练=656  验证=164  特征维度=1280
+    Epoch 01: MCC=0.9045  AUPRC=0.9665  AUROC=0.9707  F1=0.9286  Accuracy=0.9634  Precision=0.9070  Recall=0.9512
+    Epoch 02: MCC=0.9365  AUPRC=0.9815  AUROC=0.9798  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 03: MCC=0.9349  AUPRC=0.9655  AUROC=0.9649  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 04: MCC=0.9675  AUPRC=0.9826  AUROC=0.9857  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 05: MCC=0.9512  AUPRC=0.9854  AUROC=0.9929  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 06: MCC=0.9675  AUPRC=0.9972  AUROC=0.9990  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 07: MCC=0.9675  AUPRC=0.9904  AUROC=0.9960  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 08: MCC=0.9512  AUPRC=0.9903  AUROC=0.9956  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 09: MCC=0.9675  AUPRC=0.9893  AUROC=0.9946  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 10: MCC=0.9675  AUPRC=0.9880  AUROC=0.9931  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 11: MCC=0.9512  AUPRC=0.9853  AUROC=0.9919  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 12: MCC=0.9512  AUPRC=0.9858  AUROC=0.9915  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 13: MCC=0.9512  AUPRC=0.9872  AUROC=0.9933  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 14: MCC=0.9512  AUPRC=0.9912  AUROC=0.9962  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 15: MCC=0.9512  AUPRC=0.9869  AUROC=0.9941  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 16: MCC=0.9512  AUPRC=0.9846  AUROC=0.9923  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 17: MCC=0.9512  AUPRC=0.9877  AUROC=0.9942  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 18: MCC=0.9512  AUPRC=0.9844  AUROC=0.9923  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 19: MCC=0.9349  AUPRC=0.9862  AUROC=0.9937  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 20: MCC=0.9349  AUPRC=0.9851  AUROC=0.9929  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 21: MCC=0.9349  AUPRC=0.9803  AUROC=0.9885  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 22: MCC=0.9349  AUPRC=0.9809  AUROC=0.9879  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 23: MCC=0.9512  AUPRC=0.9805  AUROC=0.9885  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 24: MCC=0.9512  AUPRC=0.9777  AUROC=0.9835  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 25: MCC=0.9349  AUPRC=0.9767  AUROC=0.9804  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 26: MCC=0.9349  AUPRC=0.9773  AUROC=0.9831  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 27: MCC=0.9349  AUPRC=0.9773  AUROC=0.9845  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 28: MCC=0.9675  AUPRC=0.9817  AUROC=0.9901  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 29: MCC=0.9349  AUPRC=0.9761  AUROC=0.9833  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 30: MCC=0.9512  AUPRC=0.9764  AUROC=0.9839  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 31: MCC=0.9512  AUPRC=0.9772  AUROC=0.9855  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 32: MCC=0.9675  AUPRC=0.9777  AUROC=0.9859  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 33: MCC=0.9512  AUPRC=0.9782  AUROC=0.9865  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 34: MCC=0.9675  AUPRC=0.9787  AUROC=0.9875  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 35: MCC=0.9675  AUPRC=0.9774  AUROC=0.9859  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 36: MCC=0.9675  AUPRC=0.9751  AUROC=0.9827  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 37: MCC=0.9675  AUPRC=0.9769  AUROC=0.9855  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 38: MCC=0.9675  AUPRC=0.9776  AUROC=0.9855  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 39: MCC=0.9675  AUPRC=0.9779  AUROC=0.9857  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 40: MCC=0.9512  AUPRC=0.9773  AUROC=0.9845  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 41: MCC=0.9512  AUPRC=0.9769  AUROC=0.9843  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 42: MCC=0.9675  AUPRC=0.9768  AUROC=0.9847  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 43: MCC=0.9349  AUPRC=0.9775  AUROC=0.9853  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 44: MCC=0.9349  AUPRC=0.9781  AUROC=0.9857  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 45: MCC=0.9349  AUPRC=0.9756  AUROC=0.9833  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 46: MCC=0.9675  AUPRC=0.9777  AUROC=0.9861  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 47: MCC=0.9512  AUPRC=0.9775  AUROC=0.9859  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 48: MCC=0.9512  AUPRC=0.9762  AUROC=0.9835  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 49: MCC=0.9675  AUPRC=0.9771  AUROC=0.9849  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 50: MCC=0.9512  AUPRC=0.9788  AUROC=0.9869  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+  → Fold 2 最佳Epoch: 4（MCC=0.9675）
+
+  [Fold 3]  训练=656  验证=164  特征维度=1280
+    Epoch 01: MCC=0.9675  AUPRC=0.9842  AUROC=0.9849  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 02: MCC=0.9517  AUPRC=0.9983  AUROC=0.9994  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 03: MCC=0.9509  AUPRC=0.9977  AUROC=0.9992  F1=0.9630  Accuracy=0.9817  Precision=0.9750  Recall=0.9512
+    Epoch 04: MCC=0.9675  AUPRC=0.9994  AUROC=0.9998  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 05: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 06: MCC=0.9685  AUPRC=0.9994  AUROC=0.9998  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 07: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 08: MCC=0.9675  AUPRC=0.9988  AUROC=0.9996  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 09: MCC=0.9685  AUPRC=0.9982  AUROC=0.9994  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 10: MCC=0.9685  AUPRC=0.9976  AUROC=0.9992  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 11: MCC=0.9685  AUPRC=0.9976  AUROC=0.9992  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 12: MCC=0.9675  AUPRC=0.9982  AUROC=0.9994  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 13: MCC=0.9840  AUPRC=0.9976  AUROC=0.9992  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 14: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 15: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 16: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 17: MCC=0.9840  AUPRC=0.9982  AUROC=0.9994  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 18: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 19: MCC=0.9840  AUPRC=1.0000  AUROC=1.0000  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 20: MCC=0.9840  AUPRC=1.0000  AUROC=1.0000  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 21: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 22: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 23: MCC=0.9685  AUPRC=0.9988  AUROC=0.9996  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 24: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 25: MCC=0.9685  AUPRC=0.9988  AUROC=0.9996  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 26: MCC=0.9685  AUPRC=0.9988  AUROC=0.9996  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 27: MCC=0.9675  AUPRC=0.9994  AUROC=0.9998  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 28: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 29: MCC=0.9675  AUPRC=0.9988  AUROC=0.9996  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 30: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 31: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 32: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 33: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 34: MCC=0.9685  AUPRC=0.9994  AUROC=0.9998  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 35: MCC=0.9685  AUPRC=0.9988  AUROC=0.9997  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 36: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 37: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 38: MCC=0.9685  AUPRC=0.9988  AUROC=0.9996  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 39: MCC=0.9685  AUPRC=0.9988  AUROC=0.9996  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 40: MCC=0.9685  AUPRC=0.9988  AUROC=0.9996  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 41: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 42: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 43: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 44: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 45: MCC=0.9685  AUPRC=0.9988  AUROC=0.9996  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 46: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 47: MCC=0.9685  AUPRC=0.9988  AUROC=0.9996  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 48: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 49: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 50: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+  → Fold 3 最佳Epoch: 5（MCC=0.9840）
+
+  [Fold 4]  训练=656  验证=164  特征维度=1280
+    Epoch 01: MCC=0.9389  AUPRC=0.9900  AUROC=0.9968  F1=0.9535  Accuracy=0.9756  Precision=0.9111  Recall=1.0000
+    Epoch 02: MCC=0.9365  AUPRC=0.9983  AUROC=0.9994  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 03: MCC=0.9182  AUPRC=0.9713  AUROC=0.9758  F1=0.9383  Accuracy=0.9695  Precision=0.9500  Recall=0.9268
+    Epoch 04: MCC=0.9365  AUPRC=0.9900  AUROC=0.9970  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 05: MCC=0.9182  AUPRC=0.9880  AUROC=0.9964  F1=0.9383  Accuracy=0.9695  Precision=0.9500  Recall=0.9268
+    Epoch 06: MCC=0.9535  AUPRC=0.9839  AUROC=0.9958  F1=0.9647  Accuracy=0.9817  Precision=0.9318  Recall=1.0000
+    Epoch 07: MCC=0.8844  AUPRC=0.9841  AUROC=0.9950  F1=0.9114  Accuracy=0.9573  Precision=0.9474  Recall=0.8780
+    Epoch 08: MCC=0.9685  AUPRC=0.9938  AUROC=0.9980  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 09: MCC=0.9350  AUPRC=0.9878  AUROC=0.9962  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 10: MCC=0.9350  AUPRC=0.9905  AUROC=0.9970  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 11: MCC=0.9517  AUPRC=0.9897  AUROC=0.9968  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 12: MCC=0.9517  AUPRC=0.9915  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 13: MCC=0.9517  AUPRC=0.9900  AUROC=0.9968  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 14: MCC=0.9517  AUPRC=0.9848  AUROC=0.9956  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 15: MCC=0.9517  AUPRC=0.9866  AUROC=0.9960  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 16: MCC=0.9517  AUPRC=0.9895  AUROC=0.9968  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 17: MCC=0.9675  AUPRC=0.9916  AUROC=0.9974  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 18: MCC=0.9517  AUPRC=0.9905  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 19: MCC=0.9517  AUPRC=0.9905  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 20: MCC=0.9517  AUPRC=0.9921  AUROC=0.9976  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 21: MCC=0.9517  AUPRC=0.9897  AUROC=0.9970  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 22: MCC=0.9517  AUPRC=0.9905  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 23: MCC=0.9517  AUPRC=0.9860  AUROC=0.9962  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 24: MCC=0.9517  AUPRC=0.9929  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 25: MCC=0.9675  AUPRC=0.9936  AUROC=0.9980  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 26: MCC=0.9517  AUPRC=0.9936  AUROC=0.9980  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 27: MCC=0.9517  AUPRC=0.9936  AUROC=0.9980  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 28: MCC=0.9517  AUPRC=0.9897  AUROC=0.9970  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 29: MCC=0.9517  AUPRC=0.9897  AUROC=0.9970  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 30: MCC=0.9517  AUPRC=0.9914  AUROC=0.9974  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 31: MCC=0.9517  AUPRC=0.9914  AUROC=0.9974  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 32: MCC=0.9517  AUPRC=0.9905  AUROC=0.9973  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 33: MCC=0.9517  AUPRC=0.9897  AUROC=0.9970  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 34: MCC=0.9517  AUPRC=0.9914  AUROC=0.9974  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 35: MCC=0.9517  AUPRC=0.9905  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 36: MCC=0.9509  AUPRC=0.9921  AUROC=0.9976  F1=0.9630  Accuracy=0.9817  Precision=0.9750  Recall=0.9512
+    Epoch 37: MCC=0.9517  AUPRC=0.9905  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 38: MCC=0.9509  AUPRC=0.9921  AUROC=0.9976  F1=0.9630  Accuracy=0.9817  Precision=0.9750  Recall=0.9512
+    Epoch 39: MCC=0.9517  AUPRC=0.9908  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 40: MCC=0.9517  AUPRC=0.9897  AUROC=0.9970  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 41: MCC=0.9517  AUPRC=0.9905  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 42: MCC=0.9517  AUPRC=0.9905  AUROC=0.9973  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 43: MCC=0.9517  AUPRC=0.9905  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 44: MCC=0.9517  AUPRC=0.9929  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 45: MCC=0.9517  AUPRC=0.9905  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 46: MCC=0.9517  AUPRC=0.9888  AUROC=0.9969  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 47: MCC=0.9517  AUPRC=0.9888  AUROC=0.9968  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 48: MCC=0.9517  AUPRC=0.9905  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 49: MCC=0.9517  AUPRC=0.9897  AUROC=0.9970  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 50: MCC=0.9517  AUPRC=0.9906  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+  → Fold 4 最佳Epoch: 8（MCC=0.9685）
+
+─────────────────────────────────────────────────────────────────
+C-AVP 5折平均: MCC=0.9743±0.0164  AUPRC=0.9946±0.0064  AUROC=0.9965±0.0054  F1=0.9806±0.0123  Accuracy=0.9902±0.0062  Precision=0.9764±0.0211  Recall=0.9854±0.0195
+  📊 图表保存至 results/plots/CAVP_ESM2.png
+
+=================================================================
+C-AVP 模型  特征=ESM2_ALL  epochs=50
+=================================================================
+使用设备: cuda
+
+  [Fold 0]  训练=656  验证=164  特征维度=1757
+    Epoch 01: MCC=0.8975  AUPRC=0.9930  AUROC=0.9974  F1=0.9213  Accuracy=0.9573  Precision=0.8542  Recall=1.0000
+    Epoch 02: MCC=0.9517  AUPRC=0.9967  AUROC=0.9988  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 03: MCC=0.9365  AUPRC=0.9973  AUROC=0.9990  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 04: MCC=0.9073  AUPRC=0.9969  AUROC=0.9988  F1=0.9302  Accuracy=0.9634  Precision=0.8889  Recall=0.9756
+    Epoch 05: MCC=0.9217  AUPRC=0.9936  AUROC=0.9976  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 06: MCC=0.9365  AUPRC=0.9949  AUROC=0.9980  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 07: MCC=0.9217  AUPRC=0.9957  AUROC=0.9984  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 08: MCC=0.9073  AUPRC=0.9957  AUROC=0.9984  F1=0.9302  Accuracy=0.9634  Precision=0.8889  Recall=0.9756
+    Epoch 09: MCC=0.9195  AUPRC=0.9945  AUROC=0.9980  F1=0.9398  Accuracy=0.9695  Precision=0.9286  Recall=0.9512
+    Epoch 10: MCC=0.9195  AUPRC=0.9950  AUROC=0.9982  F1=0.9398  Accuracy=0.9695  Precision=0.9286  Recall=0.9512
+    Epoch 11: MCC=0.9517  AUPRC=0.9955  AUROC=0.9984  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 12: MCC=0.9365  AUPRC=0.9955  AUROC=0.9984  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 13: MCC=0.9517  AUPRC=0.9955  AUROC=0.9984  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 14: MCC=0.9685  AUPRC=0.9971  AUROC=0.9990  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 15: MCC=0.9535  AUPRC=0.9983  AUROC=0.9994  F1=0.9647  Accuracy=0.9817  Precision=0.9318  Recall=1.0000
+    Epoch 16: MCC=0.9685  AUPRC=0.9977  AUROC=0.9992  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 17: MCC=0.9685  AUPRC=0.9965  AUROC=0.9988  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 18: MCC=0.9517  AUPRC=0.9953  AUROC=0.9984  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 19: MCC=0.9517  AUPRC=0.9951  AUROC=0.9984  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 20: MCC=0.9517  AUPRC=0.9951  AUROC=0.9984  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 21: MCC=0.9517  AUPRC=0.9957  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 22: MCC=0.9517  AUPRC=0.9945  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 23: MCC=0.9517  AUPRC=0.9957  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 24: MCC=0.9517  AUPRC=0.9945  AUROC=0.9982  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 25: MCC=0.9675  AUPRC=0.9906  AUROC=0.9970  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 26: MCC=0.9217  AUPRC=0.9898  AUROC=0.9968  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 27: MCC=0.9365  AUPRC=0.9898  AUROC=0.9968  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 28: MCC=0.9217  AUPRC=0.9898  AUROC=0.9968  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 29: MCC=0.9217  AUPRC=0.9906  AUROC=0.9970  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 30: MCC=0.9350  AUPRC=0.9950  AUROC=0.9982  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 31: MCC=0.9350  AUPRC=0.9961  AUROC=0.9986  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 32: MCC=0.9365  AUPRC=0.9959  AUROC=0.9986  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 33: MCC=0.9517  AUPRC=0.9959  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 34: MCC=0.9517  AUPRC=0.9959  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 35: MCC=0.9535  AUPRC=0.9959  AUROC=0.9986  F1=0.9647  Accuracy=0.9817  Precision=0.9318  Recall=1.0000
+    Epoch 36: MCC=0.9517  AUPRC=0.9961  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 37: MCC=0.9517  AUPRC=0.9961  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 38: MCC=0.9365  AUPRC=0.9954  AUROC=0.9984  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 39: MCC=0.9517  AUPRC=0.9954  AUROC=0.9984  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 40: MCC=0.9517  AUPRC=0.9961  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 41: MCC=0.9217  AUPRC=0.9954  AUROC=0.9984  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 42: MCC=0.9517  AUPRC=0.9961  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 43: MCC=0.9350  AUPRC=0.9961  AUROC=0.9986  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 44: MCC=0.9350  AUPRC=0.9967  AUROC=0.9988  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 45: MCC=0.9517  AUPRC=0.9961  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 46: MCC=0.9517  AUPRC=0.9961  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 47: MCC=0.9350  AUPRC=0.9961  AUROC=0.9986  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 48: MCC=0.9517  AUPRC=0.9961  AUROC=0.9986  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 49: MCC=0.9350  AUPRC=0.9961  AUROC=0.9986  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 50: MCC=0.9350  AUPRC=0.9961  AUROC=0.9986  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+  → Fold 0 最佳Epoch: 14（MCC=0.9685）
+
+  [Fold 1]  训练=656  验证=164  特征维度=1757
+    Epoch 01: MCC=0.9389  AUPRC=0.9961  AUROC=0.9986  F1=0.9535  Accuracy=0.9756  Precision=0.9111  Recall=1.0000
+    Epoch 02: MCC=0.9217  AUPRC=0.9973  AUROC=0.9990  F1=0.9412  Accuracy=0.9695  Precision=0.9091  Recall=0.9756
+    Epoch 03: MCC=0.9512  AUPRC=1.0000  AUROC=1.0000  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 04: MCC=0.9685  AUPRC=1.0000  AUROC=1.0000  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 05: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 06: MCC=0.9512  AUPRC=1.0000  AUROC=1.0000  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 07: MCC=0.9675  AUPRC=0.9988  AUROC=0.9996  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 08: MCC=0.9675  AUPRC=0.9983  AUROC=0.9994  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 09: MCC=0.9675  AUPRC=0.9989  AUROC=0.9996  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 10: MCC=0.9675  AUPRC=0.9977  AUROC=0.9992  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 11: MCC=0.9675  AUPRC=0.9989  AUROC=0.9996  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 12: MCC=0.9675  AUPRC=0.9989  AUROC=0.9996  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 13: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 14: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 15: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 16: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 17: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 18: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 19: MCC=0.9685  AUPRC=0.9989  AUROC=0.9996  F1=0.9762  Accuracy=0.9878  Precision=0.9535  Recall=1.0000
+    Epoch 20: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 21: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 22: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 23: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 24: MCC=0.9840  AUPRC=1.0000  AUROC=1.0000  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 25: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 26: MCC=0.9675  AUPRC=0.9989  AUROC=0.9996  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 27: MCC=0.9837  AUPRC=0.9994  AUROC=0.9998  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 28: MCC=0.9837  AUPRC=0.9994  AUROC=0.9998  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 29: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 30: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 31: MCC=0.9349  AUPRC=1.0000  AUROC=1.0000  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 32: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 33: MCC=0.9675  AUPRC=1.0000  AUROC=1.0000  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 34: MCC=0.9349  AUPRC=1.0000  AUROC=1.0000  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 35: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 36: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 37: MCC=0.9349  AUPRC=1.0000  AUROC=1.0000  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 38: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 39: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 40: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 41: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 42: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 43: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 44: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 45: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 46: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 47: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 48: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 49: MCC=0.9512  AUPRC=1.0000  AUROC=1.0000  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 50: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+  → Fold 1 最佳Epoch: 5（MCC=1.0000）
+
+  [Fold 2]  训练=656  验证=164  特征维度=1757
+    Epoch 01: MCC=0.8899  AUPRC=0.9788  AUROC=0.9808  F1=0.9176  Accuracy=0.9573  Precision=0.8864  Recall=0.9512
+    Epoch 02: MCC=0.9512  AUPRC=0.9716  AUROC=0.9720  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 03: MCC=0.9512  AUPRC=0.9657  AUROC=0.9607  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 04: MCC=0.9675  AUPRC=0.9782  AUROC=0.9863  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 05: MCC=0.9512  AUPRC=0.9874  AUROC=0.9937  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 06: MCC=0.9512  AUPRC=0.9903  AUROC=0.9960  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 07: MCC=0.9512  AUPRC=0.9887  AUROC=0.9950  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 08: MCC=0.9675  AUPRC=0.9901  AUROC=0.9954  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 09: MCC=0.9675  AUPRC=0.9866  AUROC=0.9937  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 10: MCC=0.9675  AUPRC=0.9866  AUROC=0.9939  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 11: MCC=0.9675  AUPRC=0.9856  AUROC=0.9931  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 12: MCC=0.9675  AUPRC=0.9828  AUROC=0.9913  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 13: MCC=0.9675  AUPRC=0.9821  AUROC=0.9907  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 14: MCC=0.9675  AUPRC=0.9836  AUROC=0.9919  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 15: MCC=0.9675  AUPRC=0.9834  AUROC=0.9917  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 16: MCC=0.9675  AUPRC=0.9872  AUROC=0.9939  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 17: MCC=0.9509  AUPRC=0.9883  AUROC=0.9941  F1=0.9630  Accuracy=0.9817  Precision=0.9750  Recall=0.9512
+    Epoch 18: MCC=0.9512  AUPRC=0.9873  AUROC=0.9941  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 19: MCC=0.9349  AUPRC=0.9846  AUROC=0.9925  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 20: MCC=0.9349  AUPRC=0.9865  AUROC=0.9931  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 21: MCC=0.9675  AUPRC=0.9862  AUROC=0.9923  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 22: MCC=0.9675  AUPRC=0.9831  AUROC=0.9877  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 23: MCC=0.9675  AUPRC=0.9805  AUROC=0.9835  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 24: MCC=0.9512  AUPRC=0.9785  AUROC=0.9826  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 25: MCC=0.9675  AUPRC=0.9819  AUROC=0.9867  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 26: MCC=0.9675  AUPRC=0.9830  AUROC=0.9857  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 27: MCC=0.9675  AUPRC=0.9822  AUROC=0.9859  F1=0.9750  Accuracy=0.9878  Precision=1.0000  Recall=0.9512
+    Epoch 28: MCC=0.9512  AUPRC=0.9811  AUROC=0.9857  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 29: MCC=0.9349  AUPRC=0.9806  AUROC=0.9837  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 30: MCC=0.9349  AUPRC=0.9804  AUROC=0.9837  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 31: MCC=0.9349  AUPRC=0.9812  AUROC=0.9843  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 32: MCC=0.9349  AUPRC=0.9810  AUROC=0.9839  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 33: MCC=0.9349  AUPRC=0.9812  AUROC=0.9843  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 34: MCC=0.9512  AUPRC=0.9808  AUROC=0.9831  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 35: MCC=0.9349  AUPRC=0.9825  AUROC=0.9855  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 36: MCC=0.9349  AUPRC=0.9819  AUROC=0.9839  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 37: MCC=0.9349  AUPRC=0.9820  AUROC=0.9843  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 38: MCC=0.9349  AUPRC=0.9819  AUROC=0.9841  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 39: MCC=0.9349  AUPRC=0.9821  AUROC=0.9845  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 40: MCC=0.9349  AUPRC=0.9822  AUROC=0.9849  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 41: MCC=0.9512  AUPRC=0.9821  AUROC=0.9845  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 42: MCC=0.9349  AUPRC=0.9824  AUROC=0.9853  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 43: MCC=0.9512  AUPRC=0.9821  AUROC=0.9845  F1=0.9620  Accuracy=0.9817  Precision=1.0000  Recall=0.9268
+    Epoch 44: MCC=0.9349  AUPRC=0.9827  AUROC=0.9861  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 45: MCC=0.9349  AUPRC=0.9823  AUROC=0.9851  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 46: MCC=0.9349  AUPRC=0.9819  AUROC=0.9841  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 47: MCC=0.9349  AUPRC=0.9819  AUROC=0.9841  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 48: MCC=0.9349  AUPRC=0.9822  AUROC=0.9847  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 49: MCC=0.9349  AUPRC=0.9823  AUROC=0.9851  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+    Epoch 50: MCC=0.9349  AUPRC=0.9820  AUROC=0.9843  F1=0.9487  Accuracy=0.9756  Precision=1.0000  Recall=0.9024
+  → Fold 2 最佳Epoch: 4（MCC=0.9675）
+
+  [Fold 3]  训练=656  验证=164  特征维度=1757
+    Epoch 01: MCC=0.9837  AUPRC=0.9893  AUROC=0.9937  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 02: MCC=0.9837  AUPRC=0.9989  AUROC=0.9996  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 03: MCC=0.9675  AUPRC=0.9994  AUROC=0.9998  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 04: MCC=0.9837  AUPRC=0.9994  AUROC=0.9998  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 05: MCC=0.9840  AUPRC=0.9994  AUROC=0.9998  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 06: MCC=0.9840  AUPRC=0.9988  AUROC=0.9996  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 07: MCC=0.9675  AUPRC=0.9994  AUROC=0.9998  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 08: MCC=0.9837  AUPRC=0.9994  AUROC=0.9998  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 09: MCC=0.9837  AUPRC=0.9994  AUROC=0.9998  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 10: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 11: MCC=0.9837  AUPRC=0.9983  AUROC=0.9994  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 12: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 13: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 14: MCC=0.9840  AUPRC=1.0000  AUROC=1.0000  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 15: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 16: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 17: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 18: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 19: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 20: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 21: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 22: MCC=0.9837  AUPRC=1.0000  AUROC=1.0000  F1=0.9877  Accuracy=0.9939  Precision=1.0000  Recall=0.9756
+    Epoch 23: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 24: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 25: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 26: MCC=0.9840  AUPRC=1.0000  AUROC=1.0000  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 27: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 28: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 29: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 30: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 31: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 32: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 33: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 34: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 35: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 36: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 37: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 38: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 39: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 40: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 41: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 42: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 43: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 44: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 45: MCC=0.9840  AUPRC=1.0000  AUROC=1.0000  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 46: MCC=0.9840  AUPRC=1.0000  AUROC=1.0000  F1=0.9880  Accuracy=0.9939  Precision=0.9762  Recall=1.0000
+    Epoch 47: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 48: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 49: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+    Epoch 50: MCC=1.0000  AUPRC=1.0000  AUROC=1.0000  F1=1.0000  Accuracy=1.0000  Precision=1.0000  Recall=1.0000
+  → Fold 3 最佳Epoch: 12（MCC=1.0000）
+
+  [Fold 4]  训练=656  验证=164  特征维度=1757
+    Epoch 01: MCC=0.8798  AUPRC=0.9932  AUROC=0.9974  F1=0.9091  Accuracy=0.9512  Precision=0.8511  Recall=0.9756
+    Epoch 02: MCC=0.8844  AUPRC=0.9795  AUROC=0.9917  F1=0.9114  Accuracy=0.9573  Precision=0.9474  Recall=0.8780
+    Epoch 03: MCC=0.9535  AUPRC=0.9874  AUROC=0.9962  F1=0.9647  Accuracy=0.9817  Precision=0.9318  Recall=1.0000
+    Epoch 04: MCC=0.9350  AUPRC=0.9729  AUROC=0.9935  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 05: MCC=0.9365  AUPRC=0.9948  AUROC=0.9982  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 06: MCC=0.9365  AUPRC=0.9966  AUROC=0.9988  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 07: MCC=0.9517  AUPRC=0.9918  AUROC=0.9974  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 08: MCC=0.9517  AUPRC=0.9923  AUROC=0.9976  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 09: MCC=0.9517  AUPRC=0.9886  AUROC=0.9966  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 10: MCC=0.9350  AUPRC=0.9808  AUROC=0.9915  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 11: MCC=0.9365  AUPRC=0.9915  AUROC=0.9972  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 12: MCC=0.9195  AUPRC=0.9922  AUROC=0.9974  F1=0.9398  Accuracy=0.9695  Precision=0.9286  Recall=0.9512
+    Epoch 13: MCC=0.9195  AUPRC=0.9922  AUROC=0.9974  F1=0.9398  Accuracy=0.9695  Precision=0.9286  Recall=0.9512
+    Epoch 14: MCC=0.9365  AUPRC=0.9913  AUROC=0.9972  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 15: MCC=0.9195  AUPRC=0.9903  AUROC=0.9968  F1=0.9398  Accuracy=0.9695  Precision=0.9286  Recall=0.9512
+    Epoch 16: MCC=0.9195  AUPRC=0.9879  AUROC=0.9962  F1=0.9398  Accuracy=0.9695  Precision=0.9286  Recall=0.9512
+    Epoch 17: MCC=0.9350  AUPRC=0.9877  AUROC=0.9964  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 18: MCC=0.9517  AUPRC=0.9878  AUROC=0.9964  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 19: MCC=0.9517  AUPRC=0.9910  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 20: MCC=0.9517  AUPRC=0.9918  AUROC=0.9974  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 21: MCC=0.9517  AUPRC=0.9905  AUROC=0.9970  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 22: MCC=0.9517  AUPRC=0.9918  AUROC=0.9974  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 23: MCC=0.9365  AUPRC=0.9945  AUROC=0.9982  F1=0.9524  Accuracy=0.9756  Precision=0.9302  Recall=0.9756
+    Epoch 24: MCC=0.9517  AUPRC=0.9938  AUROC=0.9980  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 25: MCC=0.9350  AUPRC=0.9932  AUROC=0.9978  F1=0.9512  Accuracy=0.9756  Precision=0.9512  Recall=0.9512
+    Epoch 26: MCC=0.9517  AUPRC=0.9910  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 27: MCC=0.9517  AUPRC=0.9908  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 28: MCC=0.9517  AUPRC=0.9908  AUROC=0.9972  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 29: MCC=0.9517  AUPRC=0.9889  AUROC=0.9964  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 30: MCC=0.9675  AUPRC=0.9881  AUROC=0.9961  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 31: MCC=0.9517  AUPRC=0.9916  AUROC=0.9974  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 32: MCC=0.9675  AUPRC=0.9916  AUROC=0.9974  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 33: MCC=0.9517  AUPRC=0.9916  AUROC=0.9974  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 34: MCC=0.9675  AUPRC=0.9931  AUROC=0.9978  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 35: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 36: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 37: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 38: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 39: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 40: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 41: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 42: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 43: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 44: MCC=0.9675  AUPRC=0.9931  AUROC=0.9978  F1=0.9756  Accuracy=0.9878  Precision=0.9756  Recall=0.9756
+    Epoch 45: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 46: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 47: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 48: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 49: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+    Epoch 50: MCC=0.9517  AUPRC=0.9931  AUROC=0.9978  F1=0.9639  Accuracy=0.9817  Precision=0.9524  Recall=0.9756
+  → Fold 4 最佳Epoch: 30（MCC=0.9675）
+
+─────────────────────────────────────────────────────────────────
+C-AVP 5折平均: MCC=0.9807±0.0158  AUPRC=0.9927±0.0085  AUROC=0.9963±0.0052  F1=0.9854±0.0120  Accuracy=0.9927±0.0060  Precision=0.9858±0.0187  Recall=0.9854±0.0195
+  📊 图表保存至 results/plots/CAVP_ESM2_ALL.png
+
+✅ C-AVP结果保存至 results/cavp_results.csv
+✅ 图表保存至 results/plots/
